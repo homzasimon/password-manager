@@ -81,7 +81,7 @@ password-manager/
 # Roadmap
 
 ## Phase 1 – Project Setup
-* [ ] Create project structure
+* [X] Create project structure
 * [ ] Configure virtual environment
 * [ ] Install dependencies
 * [ ] Configure Git
