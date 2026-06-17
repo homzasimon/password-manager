@@ -83,8 +83,8 @@ password-manager/
 ## Phase 1 – Project Setup
 * [X] Create project structure
 * [X] Configure virtual environment
-* [ ] Install dependencies
-* [ ] Configure Git
+* [X] Install dependencies
+* [X] Configure Git
 
 ---
 
