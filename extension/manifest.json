@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Password Manager",
+  "version": "1.0.0",
+  "description": "Fill a saved login from your local vault on its matching HTTPS website.",
+  "permissions": ["activeTab", "scripting", "nativeMessaging"],
+  "action": {
+    "default_title": "Open Password Manager",
+    "default_popup": "popup.html"
+  }
+}
