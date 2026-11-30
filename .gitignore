@@ -216,3 +216,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local vaults, SQLite sidecars and portable encrypted backups
+*.sqlite3
+*.sqlite3-*
+*.pmvault

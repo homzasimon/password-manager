@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Password Manager</title>
+  <link rel="stylesheet" href="popup.css">
+  <script defer src="fill.js"></script>
+  <script defer src="popup.js"></script>
+</head>
+<body>
+  <h1>Password Manager</h1>
+  <p id="origin"></p>
+  <form id="unlock">
+    <label>Vault name<input id="vault" value="personal" required autocomplete="off"></label>
+    <label>Master password<input id="master" type="password" required autocomplete="off"></label>
+    <button>Unlock vault</button>
+  </form>
+  <section id="accounts" hidden>
+    <label>Saved account<select id="account"></select></label>
+    <div><button id="fill">Fill login</button><button class="secondary" id="lock">Lock</button></div>
+  </section>
+  <p role="status" id="status" aria-live="polite"></p>
+</body>
+</html>
